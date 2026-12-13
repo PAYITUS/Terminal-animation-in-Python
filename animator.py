@@ -5,6 +5,7 @@ print("1: RICKROLL")
 print("2: RUNNER")
 print("3: DONUT")
 print("4: PARROT")
+print("5: EARTH")
 print("Ctrl + c to exit")
 opcion = int(input("Chose an option: "))
 if opcion == 1:
@@ -18,6 +19,8 @@ elif opcion == 3:
 
 elif opcion == 4:
     subprocess.run(["curl", "ascii.live/parrot"])
+elif opcion == 5:
+    subprocess.run(["curl", "ascii.live/earth"])
 else:
     print("INVALID OPCION")
     sys.exit()
