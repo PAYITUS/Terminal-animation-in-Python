@@ -7,7 +7,7 @@ def clean_screen():
 def exit_code():
     clean_screen()
     print("INVALID OPCION")
-    sys.exit
+    sys.exit()
 print("TERMINAL ANIMATIONS")
 print("1: RICKROLL")
 print("2: RUNNER")
