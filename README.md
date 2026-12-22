@@ -26,22 +26,6 @@ An interactive **ASCII animation player** for the terminal, compatible with both
     
 ---
 
-## 🚀 Installation & Running
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd Terminal-animation-in-Python
-   ```
-
-2. **Run the player:**
-   ```bash
-   python3 animator.py
-   ```
-   *(On Windows, use `python animator.py`)*
-
----
-
 ## 🎮 How to Use
 
 * **Navigation:** Select your desired animation using the **number keys** on your keyboard or keypad.
