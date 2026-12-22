@@ -31,7 +31,6 @@ An interactive **ASCII animation player** for the terminal, compatible with both
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/PAYITUS/Terminal-animation-in-Python.git
-   mkdir Terminal-animation-in-Python
    cd Terminal-animation-in-Python
    ```
 
