@@ -47,7 +47,7 @@ An interactive **ASCII animation player** for the terminal, compatible with both
 
 * **Navigation:** Select your desired animation using the **number keys** on your keyboard or keypad.
 * **Connection:** An **active internet connection** is required to fetch and play the ASCII streams.
-
+* **close the animation** To close the animation, just press **Ctrl c**
 ---
 
 ## 📜 License
